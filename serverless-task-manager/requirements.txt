@@ -1,0 +1,2 @@
+# Runtime dependencies for the Lambda function are currently empty.
+# Install the test dependency with: python -m pip install pytest

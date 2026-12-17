@@ -9,4 +9,4 @@ dependencies = [
 ]
 
 [tool.pytest.ini_options]
-pythonpath = ["."]
+pythonpath = ["serverless-task-manager/src"]

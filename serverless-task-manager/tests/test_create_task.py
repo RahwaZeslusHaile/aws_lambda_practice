@@ -1,6 +1,6 @@
 import pytest
 import json
-from task_manager.create_task.app import lambda_handler
+from create_task.app import lambda_handler
 
 @pytest.fixture
 def api_gateway_event():
